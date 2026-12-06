@@ -248,6 +248,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-389XHQNKD2');
+  gtag('config', 'AW-1061714288');
 </script>
 </head>
 <body>
@@ -646,6 +647,44 @@
     <p class="footnote">Residential Inspections Pro is a local scheduling site for inspections performed by BPG Inspection, LLC.</p>
   </div>
 </footer>
+
+<!-- Google Ads conversion tracking: quote form + tap-to-call -->
+<script>
+(function () {
+  // Tap-to-call: count a Residential Phone Click when any tel: link is tapped
+  document.querySelectorAll('a[href^="tel:"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-1061714288/TfKuCPXAy8YdEPDyofoD',
+        'transport_type': 'beacon'
+      });
+    });
+  });
+
+  // Quote form: send to Formspree in the background, count a Residential Form Lead on success
+  var form = document.querySelector('form.contact-form');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    if (!window.fetch) return; // very old browser: let the normal submit happen
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]');
+    if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    }).then(function (r) {
+      if (!r.ok) throw new Error('send failed');
+      gtag('event', 'conversion', { 'send_to': 'AW-1061714288/aydtCPLAy8YdEPDyofoD' });
+      form.innerHTML = '<div style="padding:24px 0;"><h3 style="margin:0 0 8px;">Thank you — your request was sent.</h3>' +
+        '<p style="margin:0;">We reply within a few hours. Need us sooner? Call or text <a href="tel:6104170722">(610) 417-0722</a>.</p></div>';
+    }).catch(function () {
+      if (btn) { btn.disabled = false; btn.textContent = 'Get a Quote Now →'; }
+      alert('Sorry, the form did not send. Please call or text (610) 417-0722.');
+    });
+  });
+})();
+</script>
 
 </body>
 </html>
