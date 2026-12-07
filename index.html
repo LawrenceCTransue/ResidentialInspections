@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
 <title>Lehigh Valley Home Inspector | Residential Inspections Pro — PA &amp; NJ, 30 Years Experience</title>
-<meta name="description" content="Residential Inspections Pro — 30 years inspecting Lehigh Valley homes, with a specialty in older and historic homes. Serving Lehigh &amp; Northampton Counties PA, plus Warren &amp; Hunterdon Counties NJ. Call or text (610) 417-0722.">
+<meta name="description" content="Residential Inspections Pro — 30 years inspecting Lehigh Valley homes, with a specialty in older and historic homes. Serving Lehigh &amp; Northampton Counties PA, plus Warren &amp; Hunterdon Counties NJ. Call (800) 285-3001 or text (610) 417-0722.">
 <meta name="keywords" content="Lehigh Valley home inspection, home inspector Allentown PA, home inspector Bethlehem PA, home inspector Easton PA, old home inspection specialist, Warren County NJ home inspector, Hunterdon County NJ home inspector, historic home inspection PA">
 <link rel="canonical" href="https://residentialinspections.pro/">
 
@@ -17,13 +17,13 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lehigh Valley Home Inspector | Residential Inspections Pro — 30 Years Experience">
-<meta property="og:description" content="30 years inspecting homes across the Lehigh Valley and western NJ, with a specialty in older and historic homes. Call or text (610) 417-0722.">
+<meta property="og:description" content="30 years inspecting homes across the Lehigh Valley and western NJ, with a specialty in older and historic homes. Call (800) 285-3001 or text (610) 417-0722.">
 <meta property="og:url" content="https://residentialinspections.pro/">
 <meta property="og:site_name" content="Residential Inspections Pro">
 <meta property="og:image" content="https://residentialinspections.pro/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Residential Inspections Pro: 30 years of Lehigh Valley home inspections. Call or text (610) 417-0722.">
+<meta property="og:image:alt" content="Residential Inspections Pro: 30 years of Lehigh Valley home inspections. Call (800) 285-3001 or text (610) 417-0722.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index, follow">
 <meta name="geo.region" content="US-PA">
@@ -40,7 +40,7 @@
   "name": "Residential Inspections Pro",
   "description": "Residential home inspection company with 30 years of experience, licensed in New Jersey, serving the Lehigh Valley PA and western NJ.",
   "url": "https://residentialinspections.pro/",
-  "telephone": "+1-610-417-0722",
+  "telephone": "+1-800-285-3001",
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
@@ -249,6 +249,9 @@
   gtag('js', new Date());
   gtag('config', 'G-389XHQNKD2');
   gtag('config', 'AW-1061714288');
+  gtag('config', 'AW-1061714288/ZKVeCMOJ4b0ZEPDyofoD', {
+    'phone_conversion_number': '(800) 285-3001'
+  });
 </script>
 </head>
 <body>
@@ -273,7 +276,7 @@
       <a href="#reviews">Reviews</a>
     </nav>
     <div class="navcta">
-      <a href="tel:6104170722" class="callbtn ghost">Call/Text (610) 417-0722</a>
+      <a href="tel:8002853001" class="callbtn ghost">Call (800) 285-3001</a>
       <a href="#contact" class="callbtn">Schedule Inspection</a>
     </div>
   </div>
@@ -300,7 +303,8 @@
       <p class="lead">Buying a home in Allentown, Bethlehem, Easton, or anywhere in between? Get a thorough, unbiased inspection from an inspector with three decades of experience — including a specialty in older and historic homes — with a next-day digital report so you know exactly what you're buying before you close.</p>
       <div class="hero-ctas">
         <a href="#contact" class="btn btn-primary">Schedule an Inspection →</a>
-        <a href="tel:6104170722" class="btn btn-secondary">Call or Text (610) 417-0722</a>
+        <a href="tel:8002853001" class="btn btn-secondary">Call (800) 285-3001</a>
+      <a href="sms:6104170722" class="btn btn-secondary">Text (610) 417-0722</a>
       </div>
       <div class="trustrow">
         <div><span class="dot"></span>30 Years Experience</div>
@@ -612,7 +616,8 @@
           <h2>Schedule your inspection.</h2>
           <p>Same-week appointments across the Lehigh Valley and western NJ. 30 years of experience, reports delivered the next day.</p>
 
-          <div class="cline"><span class="l mono">PHONE — CALL OR TEXT</span><span class="v"><a href="tel:6104170722">(610) 417-0722</a></span></div>
+          <div class="cline"><span class="l mono">PHONE — CALL</span><span class="v"><a href="tel:8002853001">(800) 285-3001</a></span></div>
+          <div class="cline"><span class="l mono">TEXT ONLY</span><span class="v"><a href="sms:6104170722">(610) 417-0722</a></span></div>
           <div class="cline"><span class="l mono">EMAIL</span><span class="v"><a href="mailto:info@commercialinspections.pro">info@commercialinspections.pro</a></span></div>
           <div class="cline"><span class="l mono">SERVICE AREA</span><span class="v">Lehigh &amp; Northampton Counties, PA<br>Warren &amp; Hunterdon Counties, NJ</span></div>
         </div>
@@ -648,18 +653,9 @@
   </div>
 </footer>
 
-<!-- Google Ads conversion tracking: quote form + tap-to-call -->
+<!-- Google Ads conversion tracking: quote form (calls to the 800 number are tracked by Google call tracking in the head) -->
 <script>
 (function () {
-  // Tap-to-call: count a Residential Phone Click when any tel: link is tapped
-  document.querySelectorAll('a[href^="tel:"]').forEach(function (a) {
-    a.addEventListener('click', function () {
-      gtag('event', 'conversion', {
-        'send_to': 'AW-1061714288/TfKuCPXAy8YdEPDyofoD',
-        'transport_type': 'beacon'
-      });
-    });
-  });
 
   // Quote form: send to Formspree in the background, count a Residential Form Lead on success
   var form = document.querySelector('form.contact-form');
@@ -677,10 +673,10 @@
       if (!r.ok) throw new Error('send failed');
       gtag('event', 'conversion', { 'send_to': 'AW-1061714288/aydtCPLAy8YdEPDyofoD' });
       form.innerHTML = '<div style="padding:24px 0;"><h3 style="margin:0 0 8px;">Thank you — your request was sent.</h3>' +
-        '<p style="margin:0;">We reply within a few hours. Need us sooner? Call or text <a href="tel:6104170722">(610) 417-0722</a>.</p></div>';
+        '<p style="margin:0;">We reply within a few hours. Need us sooner? Call <a href="tel:8002853001">(800) 285-3001</a> or text <a href="sms:6104170722">(610) 417-0722</a>.</p></div>';
     }).catch(function () {
       if (btn) { btn.disabled = false; btn.textContent = 'Get a Quote Now →'; }
-      alert('Sorry, the form did not send. Please call or text (610) 417-0722.');
+      alert('Sorry, the form did not send. Please call (800) 285-3001 or text (610) 417-0722.');
     });
   });
 })();
